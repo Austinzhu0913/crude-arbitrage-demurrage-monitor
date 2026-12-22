@@ -86,14 +86,14 @@ Under the specified assumptions, the modeled incremental delivered-cost hurdle i
 ```text
 crude-arbitrage-demurrage-monitor/
 ├── README.md        # Research documentation & model parameters
-├── requirements.txt # Pinned environment dependencies
+├── requirements.txt # Runtime dependency ranges
 ├── crude.py         # Simulation engine, unit tests & visualizer
 └── Crude.png        # Generated 3-panel dashboard
 ```
 ### Installation & Execution
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/Austinzhu0913/crude-arbitrage-demurrage-monitor.git](https://github.com/Austinzhu0913/crude-arbitrage-demurrage-monitor.git)
+git clone https://github.com/Austinzhu0913/crude-arbitrage-demurrage-monitor.git
 cd crude-arbitrage-demurrage-monitor
 
 # 2. Install dependencies
